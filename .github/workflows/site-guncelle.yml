@@ -1,0 +1,65 @@
+name: matali.com.tr güncelle
+
+# Her gün Google Play'deki geliştirici sayfasını okur; uygulamalar, ekran görüntüleri ve
+# "Yenilikler" değiştiyse siteyi yeniden üretip FTP ile matali.com.tr hosting'ine yükler.
+on:
+  schedule:
+    - cron: '17 4 * * *'     # her gün 07:17 (Türkiye saati)
+  workflow_dispatch:          # Actions sekmesinden elle de çalıştırılabilir
+  push:
+    branches: [main]
+    paths: ['site/**', '.github/workflows/site-guncelle.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-guncelle
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Siteyi Google Play'den üret
+        run: |
+          pip install --quiet pillow
+          python site/olustur.py
+
+      - name: Yeni sürüm notlarını depoya kaydet
+        run: |
+          git config user.name "matali-site"
+          git config user.email "matali.truz@gmail.com"
+          git add site/play.json site/notlar.json site/veri.json
+          git diff --cached --quiet || (git commit -m "Site: Google Play'den güncellendi" && git push)
+
+      - name: Siteyi indirilebilir dosya olarak sakla
+        uses: actions/upload-artifact@v4
+        with:
+          name: matali-site
+          path: site/cikti/
+          retention-days: 14
+
+      - name: FTP bilgileri var mı?
+        id: ftp
+        env:
+          SUNUCU: ${{ secrets.FTP_SUNUCU }}
+        run: |
+          if [ -n "$SUNUCU" ]; then echo "var=1" >> "$GITHUB_OUTPUT"; else echo "FTP_SUNUCU gizli anahtarı yok; yükleme atlandı."; fi
+
+      - name: matali.com.tr'ye yükle (FTP)
+        if: steps.ftp.outputs.var == '1'
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SUNUCU }}
+          username: ${{ secrets.FTP_KULLANICI }}
+          password: ${{ secrets.FTP_SIFRE }}
+          protocol: ${{ secrets.FTP_PROTOKOL || 'ftps' }}
+          local-dir: site/cikti/
+          server-dir: ${{ secrets.FTP_KLASOR || 'public_html/' }}

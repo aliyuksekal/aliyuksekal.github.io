@@ -1,0 +1,656 @@
+{
+ "com.matali.iyiyim": [
+  [
+   "2026-11-09",
+   "1.8",
+   "Arapça geldi",
+   [
+    [
+     "yeni",
+     "Arapça dil desteği, sağdan sola ekran düzeniyle"
+    ]
+   ]
+  ],
+  [
+   "2026-10-30",
+   "1.7",
+   "Test kullanıcılarının isteğiyle",
+   [
+    [
+     "yeni",
+     "İlk açılışta tanıtım ekranı"
+    ],
+    [
+     "yeni",
+     "Uygulamayı paylaş ve değerlendir"
+    ],
+    [
+     "yeni",
+     "Uygulama içinden geri bildirim"
+    ],
+    [
+     "iyi",
+     "Widget artık yakınlarının durumunu gösteriyor"
+    ]
+   ]
+  ],
+  [
+   "2026-10-18",
+   "1.6",
+   "Yeni tasarım, 7 dil, Çok İyiyim",
+   [
+    [
+     "yeni",
+     "Yeni simge ve baştan tasarlanan arayüz"
+    ],
+    [
+     "yeni",
+     "7 dil ve 24 saatlik bildirim geçmişi"
+    ],
+    [
+     "yeni",
+     "Çok İyiyim ve hediye etme, Google Play doğrulamalı"
+    ],
+    [
+     "iyi",
+     "Konum kapalıysa açma penceresi; GPS → ağ → son bilinen konum sırası"
+    ],
+    [
+     "iyi",
+     "Acil kartlar ilgilenince ya da 6 saat sonra sakin renge döner"
+    ],
+    [
+     "iyi",
+     "Boyutlandırılabilen widget, güvenlik sıkılaştırmaları"
+    ]
+   ]
+  ],
+  [
+   "2026-10-17",
+   "1.4",
+   "Ana ekran düğmesi",
+   [
+    [
+     "yeni",
+     "Widget: tek dokunuşla İyiyim ya da konumlu Yardım iste"
+    ],
+    [
+     "yeni",
+     "Yakınlarının son haberleri büyük harflerle, kayan satırda"
+    ],
+    [
+     "iyi",
+     "Acil durumda kartın yanında arama düğmesi"
+    ]
+   ]
+  ],
+  [
+   "2026-10-17",
+   "1.2",
+   "Konum ve sesler",
+   [
+    [
+     "yeni",
+     "Yardım isteğinde konum"
+    ],
+    [
+     "yeni",
+     "5 yüksek sesli uyarı tonu"
+    ],
+    [
+     "yeni",
+     "Soru kilit ekranında ve diğer uygulamaların üstünde açılır"
+    ],
+    [
+     "iyi",
+     "Soru bekleme süresi tamamen kaldırıldı (1.3)"
+    ]
+   ]
+  ],
+  [
+   "2026-10-17",
+   "1.0",
+   "İlk sürüm",
+   [
+    [
+     "yeni",
+     "“İyi misin?” sor, bildirimden “İyiyim” de, cevapsızsa alarm"
+    ]
+   ]
+  ]
+ ],
+ "com.benim.apkatolyesi": [
+  [
+   "2026-11-15",
+   "",
+   "AI ile yap",
+   [
+    [
+     "yeni",
+     "Fikrini yaz, yapay zekâ uygulamanı dakikalar içinde hazırlasın"
+    ],
+    [
+     "yeni",
+     "Beğenmediğin yeri yaz, AI değiştirsin; geri al ve önizle"
+    ],
+    [
+     "iyi",
+     "AI Pro’ya dahil: günde 15 hak, reklamsız"
+    ],
+    [
+     "iyi",
+     "Yeni simge ve iyileştirmeler"
+    ]
+   ]
+  ],
+  [
+   "2026-10",
+   "",
+   "Google Play’de",
+   [
+    [
+     "yeni",
+     "Telefonda gerçek APK ve AAB üretimi"
+    ],
+    [
+     "yeni",
+     "Çevrimdışı gömme, geçmiş, önizleme, uygulama kilidi"
+    ],
+    [
+     "yeni",
+     "HTML kodunu doğrudan yapıştırma"
+    ],
+    [
+     "duz",
+     "Yayın derlemelerinde simge sorunu giderildi"
+    ]
+   ]
+  ]
+ ],
+ "com.benim.ormanyevmiyedefterifree": [
+  [
+   "2026-12-10",
+   "",
+   "Yeni Giderler sekmesi",
+   [
+    [
+     "yeni",
+     "Yeni Giderler sekmesi: yakıt, yedek parça / tamir, yemek / market, motor yağı / zincir"
+    ],
+    [
+     "yeni",
+     "Fişi uygulamanın kamerasıyla çekin ya da galeriden seçin; tarih, plaka, litre, KDV ve toplam kendiliğinden okunsun (internetsiz)"
+    ],
+    [
+     "yeni",
+     "Araçlara (plakaya) göre yakıt ve masraf özeti"
+    ],
+    [
+     "yeni",
+     "Giderler Mali Özet'te, kâr hesabında, PDF ve Excel raporda"
+    ],
+    [
+     "yeni",
+     "Kenardan kaydırarak geri gitme kavisli ekranlarda da çalışıyor"
+    ],
+    [
+     "duz",
+     "Küçük düzeltmeler ve iyileştirmeler"
+    ]
+   ]
+  ],
+  [
+   "2026-11-21",
+   "",
+   "Açıklama ve dekont",
+   [
+    [
+     "yeni",
+     "Ödemelere açıklama yazılabiliyor (ör. market alışverişi)"
+    ],
+    [
+     "yeni",
+     "Havale ödemelerine dekont fotoğrafı eklenebiliyor"
+    ],
+    [
+     "iyi",
+     "Açıklama ve dekont makbuzda ve PDF fişte görünüyor"
+    ],
+    [
+     "yeni",
+     "Paylaşılan fişlere uygulama bağlantısı eklendi"
+    ],
+    [
+     "duz",
+     "Küçük düzeltmeler ve iyileştirmeler"
+    ]
+   ]
+  ],
+  [
+   "2026-10",
+   "",
+   "Ücretsiz sürüm ve Pro",
+   [
+    [
+     "yeni",
+     "Ücretsiz sürüm: 2 bölme ve 3 çalışana kadar, reklamsız"
+    ],
+    [
+     "yeni",
+     "Pro ile sınırsız bölme ve çalışan"
+    ],
+    [
+     "iyi",
+     "Aynı güne iki kez yevmiye girilirse uyarı"
+    ],
+    [
+     "iyi",
+     "Yedeği geri yüklemeden önce onay"
+    ]
+   ]
+  ]
+ ],
+ "com.benim.kombinle": [
+  [
+   "2026-12-05",
+   "",
+   "Arkadaşını getir, Kraliçe Modu kazan",
+   [
+    [
+     "yeni",
+     "Arkadaşını getir, Kraliçe Modu kazan! 👑 Ayarlar'dan sana özel davet linkini paylaş."
+    ],
+    [
+     "yeni",
+     "Linkinden katılan arkadaşın 3 gün Kraliçe Modu hediye kazanır."
+    ],
+    [
+     "yeni",
+     "Uygulamayı gerçekten kullanan her 100 arkadaşın için 1 ay, 1000 arkadaşa ulaşınca ömür boyu Kraliçe Modu senin."
+    ],
+    [
+     "yeni",
+     "Kayıt olurken davet kodu girilebiliyor."
+    ],
+    [
+     "duz",
+     "Hata düzeltmeleri ve iyileştirmeler"
+    ]
+   ]
+  ],
+  [
+   "2026-11-28",
+   "",
+   "Uygulama turu",
+   [
+    [
+     "yeni",
+     "İlk kullanımda bölümleri tek tek gösteren uygulama turu (Ayarlar’dan tekrar açılır)"
+    ],
+    [
+     "iyi",
+     "Uygulamayı paylaş ve Uygulamayı puanla artık Ayarlar’da hemen görünüyor"
+    ],
+    [
+     "duz",
+     "Hata düzeltmeleri ve iyileştirmeler"
+    ]
+   ]
+  ],
+  [
+   "2026-10-30",
+   "",
+   "Yeni Kombinle modeli",
+   [
+    [
+     "yeni",
+     "Kendi yapay zekâ modeli: 38 kıyafet türü, desen, kol ve boy"
+    ],
+    [
+     "yeni",
+     "Keşfet’te kişi arama"
+    ]
+   ]
+  ],
+  [
+   "2026-10-26",
+   "",
+   "Keşfet yenilendi",
+   [
+    [
+     "yeni",
+     "Topluluk, Editör seçkisi ve Takip ettiklerim sekmeleri"
+    ],
+    [
+     "yeni",
+     "Yorumlarda @kişi etiketleme"
+    ],
+    [
+     "yeni",
+     "Sabah kombin bildirimi ve ana ekran widget’ı"
+    ],
+    [
+     "yeni",
+     "Sipariş ekran görüntüsünden dolaba ekleme"
+    ]
+   ]
+  ],
+  [
+   "2026-10-25",
+   "",
+   "Temalar ve topluluk",
+   [
+    [
+     "yeni",
+     "Turkuaz ve Nane temaları"
+    ],
+    [
+     "yeni",
+     "“A mı B mi?” anketleri"
+    ],
+    [
+     "yeni",
+     "Yapay zekâ cevaplarını sesli okuma"
+    ],
+    [
+     "yeni",
+     "Korece"
+    ]
+   ]
+  ]
+ ],
+ "com.benim.sinavhocasi": [
+  [
+   "2026-11-28",
+   "1.5.0",
+   "Rehber ve yardım",
+   [
+    [
+     "yeni",
+     "İlk açılışta adım adım rehber; istersen geçebilirsin, Ayarlar’dan tekrar açılır"
+    ],
+    [
+     "yeni",
+     "Ayarlar’da Yardım ve Sık Sorulanlar"
+    ],
+    [
+     "yeni",
+     "Uygulamayı puanla düğmesi"
+    ],
+    [
+     "iyi",
+     "Ana ekranda geri tuşuna basınca çıkış onayı"
+    ],
+    [
+     "duz",
+     "Hata düzeltmeleri ve iyileştirmeler"
+    ]
+   ]
+  ],
+  [
+   "2026-10-30",
+   "1.4.0",
+   "Sınav Hocası Plus",
+   [
+    [
+     "yeni",
+     "Veli için Plus: aylık ya da yıllık"
+    ],
+    [
+     "iyi",
+     "Satın almalar sunucuda Google Play ile doğrulanır"
+    ],
+    [
+     "yeni",
+     "İkinci veli kilidi"
+    ]
+   ]
+  ],
+  [
+   "2026-10-30",
+   "1.3",
+   "Kolaylıklar",
+   [
+    [
+     "yeni",
+     "Çocuğa isim verme"
+    ],
+    [
+     "iyi",
+     "İndirme kaldığı yerden devam eder"
+    ]
+   ]
+  ],
+  [
+   "2026-10-30",
+   "1.2",
+   "Yeni tasarım",
+   [
+    [
+     "yeni",
+     "Baştan yeni arayüz"
+    ],
+    [
+     "yeni",
+     "AMOLED ve renk temaları"
+    ]
+   ]
+  ],
+  [
+   "2026-10-30",
+   "1.1",
+   "Veli modu",
+   [
+    [
+     "yeni",
+     "Öğrenci / Veli seçimi ve bulut eşitleme"
+    ],
+    [
+     "yeni",
+     "Paylaşım ve tanıtım ekranı"
+    ]
+   ]
+  ],
+  [
+   "2026-10-30",
+   "1.0",
+   "İlk sürüm",
+   [
+    [
+     "yeni",
+     "Android uygulaması, web sürümü ve yapay zekâ sunucusu"
+    ]
+   ]
+  ]
+ ],
+ "com.benim.yevmiyedefteri": [
+  [
+   "2026-11-21",
+   "",
+   "Açıklama ve dekont",
+   [
+    [
+     "yeni",
+     "Ödemelere açıklama yazılabiliyor (ör. market alışverişi)"
+    ],
+    [
+     "yeni",
+     "Havale ödemelerine dekont fotoğrafı eklenebiliyor"
+    ],
+    [
+     "iyi",
+     "Açıklama ve dekont makbuzda ve PDF fişte görünüyor"
+    ],
+    [
+     "yeni",
+     "Paylaşılan fişlere uygulama bağlantısı eklendi"
+    ],
+    [
+     "duz",
+     "Küçük düzeltmeler ve iyileştirmeler"
+    ]
+   ]
+  ],
+  [
+   "2026-10",
+   "",
+   "İlk sürüm",
+   [
+    [
+     "yeni",
+     "Ücretsiz sürüm: 2 proje ve 3 çalışana kadar, reklamsız"
+    ],
+    [
+     "yeni",
+     "Pro: tek seferlik satın alma, abonelik yok"
+    ],
+    [
+     "yeni",
+     "Hesap kapatma ve mühürleme"
+    ],
+    [
+     "yeni",
+     "Tamamen çevrimdışı, koyu mod, Türkçe ve İngilizce"
+    ]
+   ]
+  ]
+ ],
+ "com.benim.ormankesimilanlari": [
+  [
+   "2026-11-29",
+   "",
+   "Ekran turu",
+   [
+    [
+     "yeni",
+     "İlk girişte ekran turu: menü, ilan hakkı, bildirimler ve İlan ver tek tek gösteriliyor"
+    ],
+    [
+     "yeni",
+     "Menüde ve Profil’de Uygulamayı puanla ve Uygulamayı paylaş"
+    ],
+    [
+     "duz",
+     "Hata düzeltmeleri ve iyileştirmeler"
+    ]
+   ]
+  ],
+  [
+   "2026-11",
+   "",
+   "İlk sürüm",
+   [
+    [
+     "yeni",
+     "Kesim, sürütme, istif ve nakliye ilanları; ilan fotoğrafları"
+    ],
+    [
+     "yeni",
+     "Kayıtlı aramalar, anlık bildirimler, ilan istatistikleri"
+    ],
+    [
+     "yeni",
+     "Karşılıklı puanlama ve referanslar"
+    ],
+    [
+     "yeni",
+     "Şikâyet ve engelleme; açık ve koyu tema"
+    ]
+   ]
+  ]
+ ],
+ "com.benim.agiryuk": [
+  [
+   "2026-11-29",
+   "",
+   "Düzeltmeler ve yenilikler",
+   [
+    [
+     "duz",
+     "Açılış animasyonunu ekrana dokunup geçince oluşan çökme giderildi"
+    ],
+    [
+     "duz",
+     "Oyundan çıkarken oluşan çökme giderildi"
+    ],
+    [
+     "yeni",
+     "6 dil: Türkçe, İngilizce, Rusça, Özbekçe, Çince, Korece (Ayarlar'dan değiştirilir)"
+    ],
+    [
+     "yeni",
+     "Tema seçimi: Sistem, Koyu, Açık"
+    ],
+    [
+     "yeni",
+     "Ayarlar'da Nasıl Oynanır / Sık Sorulanlar"
+    ],
+    [
+     "yeni",
+     "İlk oyunda adım adım ipuçları (kapatılabilir)"
+    ],
+    [
+     "yeni",
+     "Ana menüde çıkış onayı"
+    ]
+   ]
+  ],
+  [
+   "2026-11-26",
+   "",
+   "6 dil ve temalar",
+   [
+    [
+     "yeni",
+     "6 dil; telefonun diliyle açılır"
+    ],
+    [
+     "yeni",
+     "Tema seçimi: sistem, koyu, açık"
+    ],
+    [
+     "yeni",
+     "Yardım/SSS ve ilk oyunda ipuçları"
+    ]
+   ]
+  ],
+  [
+   "2026-11-13",
+   "",
+   "4 yeni harita",
+   [
+    [
+     "yeni",
+     "Çöl, Kutup Buzulu, Volkan, Maden Ocağı"
+    ],
+    [
+     "iyi",
+     "Göstergeler ve pedallar küçüldü, ekran ferahladı"
+    ],
+    [
+     "iyi",
+     "Yüke göre kendini düzleyen süspansiyon"
+    ]
+   ]
+  ],
+  [
+   "2026-11-09",
+   "",
+   "Haritalar ve otobüsler",
+   [
+    [
+     "yeni",
+     "Köy, Şehirlerarası, Otobüs Hattı, Ay ve Uzay"
+    ],
+    [
+     "yeni",
+     "6x6/6x4 kamyonlar, dorseli tır, 4 otobüs ve yolcular"
+    ],
+    [
+     "yeni",
+     "Odun istifi yükü"
+    ]
+   ]
+  ]
+ ]
+}

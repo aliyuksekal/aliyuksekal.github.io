@@ -1,0 +1,318 @@
+{
+ "sira": [
+  "com.matali.iyiyim",
+  "com.benim.apkatolyesi",
+  "com.benim.kombinle",
+  "com.benim.ormanyevmiyedefterifree",
+  "com.benim.sinavhocasi",
+  "com.benim.ormankesimilanlari",
+  "com.benim.agiryuk",
+  "com.benim.yevmiyedefteri"
+ ],
+ "uygulamalar": {
+  "com.matali.iyiyim": {
+   "slug": "iyiyim",
+   "ad": "İyiyim",
+   "kat": "İletişim · Güvenlik",
+   "tur": "uygulama",
+   "ac": "#3FE08F",
+   "slogan": "Sevdiklerin iyi mi? Tek dokunuşla sor, tek dokunuşla cevap ver.",
+   "ozet": "Yakınlarına “İyi misin?” diye sor; cevap gelmezse telefonun yüksek sesle seni uyarır.",
+   "aciklama": "İyiyim, yalnız yaşayan anne babalar, yolda olan eşler, uzakta okuyan çocuklar için yapıldı. Yakınına tek dokunuşla <strong>“İyi misin?”</strong> bildirimi gider; o da uygulamayı açmadan bildirimin üstünden <strong>“İyiyim”</strong> der. Belirlediğin sürede cevap gelmezse telefonun yüksek sesle seni uyarır, hemen arayabilirsin. Operatöre bağlı değildir, internetle çalışır.",
+   "ozellik": [
+    [
+     "Bildirimden cevap",
+     "Uygulamayı açmadan “İyiyim”, “Sonra ararım” ya da “Yardım lazım” de."
+    ],
+    [
+     "Cevapsızsa alarm",
+     "15 dakikadan 4 saate kadar sen seç; süre dolunca telefon sessizde olsa bile çalar."
+    ],
+    [
+     "Konumlu Yardım iste",
+     "Tek dokunuşla yardım isteği ve konumun tüm yakınlarına gider."
+    ],
+    [
+     "Herkese “İyiyim” de",
+     "Kimse sormadan tüm yakınlarına iyi olduğunu bildir."
+    ],
+    [
+     "Operatör gerekmez",
+     "SMS ya da hat kullanmaz; Wi-Fi’da bile çalışır. Telefon numarası gerekmez."
+    ],
+    [
+     "Annene hediye et",
+     "Çok İyiyim’i bir kere al, sevdiğine de hediye et."
+    ]
+   ],
+   "diller": "TR · EN · RU · UZ · ZH · KO · HI · AR",
+   "gizlilik": "https://aliyuksekal.github.io/iyiyim/gizlilik.html"
+  },
+  "com.benim.apkatolyesi": {
+   "slug": "apk-atolyesi",
+   "ad": "APK Atölyesi",
+   "kat": "Geliştirici araçları",
+   "tur": "uygulama",
+   "ac": "#FFB020",
+   "slogan": "Fikrini yaz, yapay zekâ uygulamanı yapsın. HTML’den APK ve Play paketi.",
+   "ozet": "HTML’ini yapıştır ya da fikrini yaz; telefonunda imzalı APK ve AAB çıksın.",
+   "aciklama": "APK Atölyesi, bilgisayarı olmayan geliştiriciler için. HTML dosyanı seç ya da kodu yapıştır; uygulama <strong>telefonunun içinde, internetsiz</strong> gerçek bir APK derler. Pro’da Google Play için <strong>.aab</strong> çıktısı ve <strong>“AI ile yap”</strong> var: fikrini yaz, yapay zekâ HTML’ini yazsın. Bilgisayar programı kadar ayrıntılı, herkesin anlayacağı dilde.",
+   "ozellik": [
+    [
+     "Telefonda derleme",
+     "APK cihazda, çevrimdışı üretilir."
+    ],
+    [
+     "AI ile yap",
+     "Fikrini yaz, yapay zekâ uygulamanı yazsın (Pro)."
+    ],
+    [
+     "Play için AAB",
+     "Google Play’e yüklenmeye hazır paket (Pro)."
+    ],
+    [
+     "Kaydırma hareketleri",
+     "Ürettiğin uygulamalarda sistem hareketleri çalışır."
+    ],
+    [
+     "Basit ve Pro mod",
+     "Yeni başlayan da usta da kendine göre."
+    ],
+    [
+     "Geçmiş ve önizleme",
+     "Her derleme kayıtlı; kurmadan önce önizle."
+    ]
+   ],
+   "diller": "TR · EN · RU · UZ · ZH · KO",
+   "gizlilik": "https://aliyuksekal.github.io/gizlilik/apk-atolyesi-gizlilik.html"
+  },
+  "com.benim.ormanyevmiyedefterifree": {
+   "slug": "orman-yevmiye",
+   "ad": "Orman Yevmiye Defteri",
+   "kat": "İş · Ormancılık",
+   "tur": "uygulama",
+   "ac": "#5FBF6B",
+   "slogan": "Ormandaki ekibin yevmiyesi, avansı, ödemesi; kâğıt defter olmadan.",
+   "ozet": "Bölme bölme kayıt; kimin kaç gün çalıştığı, ne aldığı, ne alacağı tek bakışta.",
+   "aciklama": "Orman Yevmiye Defteri, ormanda çalışan ekiplerin yevmiye, avans ve ödeme hesabını <strong>kâğıt deftere gerek kalmadan</strong> telefonda tutar. Bölme bölme kayıt; kimin kaç gün çalıştığı, ne kadar aldığı ve ne kadar alacağı kaldığı tek bakışta. <strong>İnternet gerekmez</strong>, ormanda çekmeyen yerde de çalışır; kayıtlar yalnızca senin telefonunda kalır.",
+   "ozellik": [
+    [
+     "Tek dokunuşla gün",
+     "Tam gün ya da yarım gün; geçmiş tarihli kayıt da girilir."
+    ],
+    [
+     "Avans ve ödeme",
+     "Nakit, havale ya da diğer; not ve dekont fotoğrafı eklenir."
+    ],
+    [
+     "Kalanı Öde",
+     "Hak ediş, ödenen ve kalan hesaplanır; tek dokunuşla sıfırla."
+    ],
+    [
+     "Hesabı paylaş",
+     "Hesap özetini WhatsApp ya da Telegram’dan anında gönder."
+    ],
+    [
+     "Yedek ve güvenlik",
+     "Google Drive’a yedek, yedek hatırlatıcı, PIN kilidi."
+    ],
+    [
+     "Yevmiye zammı",
+     "Yeni ücret seçtiğin tarihten itibaren geçerli; eski günler eski ücretle."
+    ]
+   ],
+   "diller": "TR · EN",
+   "gizlilik": "https://aliyuksekal.github.io/orman-yevmiye/gizlilik.html"
+  },
+  "com.benim.kombinle": {
+   "slug": "kombinle",
+   "ad": "Kombinle",
+   "kat": "Moda · Yaşam",
+   "tur": "uygulama",
+   "ac": "#A86BFF",
+   "slogan": "“Bugün ne giysem?” derdine son. Dolabındakilerle, havaya ve gününe göre kombin.",
+   "ozet": "Kıyafetlerinin fotoğrafını çek; Kombinle havaya, ortama ve tarzına uygun kombini hazırlasın.",
+   "aciklama": "Kombinle, kendi kıyafetlerinden <strong>hava durumuna, gününe ve tarzına</strong> uygun kombin hazırlayan akıllı bir gardırop. Fotoğrafını çektiğin kıyafetin türünü ve rengini kendisi tanır, arka planı temizler. “Öğleden sonra toplantım var” ya da “akşam düğün var” demen yeter; kombin saniyeler içinde hazır.",
+   "ozellik": [
+    [
+     "Dolabındakilerle kombin",
+     "Fotoğraftan tür ve renk tanıma, arka plan temizleme."
+    ],
+    [
+     "Her sabah hazır kombin",
+     "Günün havası ve kombinin bildirimle; ana ekran widget’ı."
+    ],
+    [
+     "AI stil asistanı",
+     "Yaz ya da sesli sor; cevapları sesli dinle."
+    ],
+    [
+     "Renk analizi",
+     "Bir selfie ile sana yakışan renkler, ruj tonları, takı rengi."
+    ],
+    [
+     "A mı B mi? · Alsam mı?",
+     "Arkadaşlarına sor; mağazadaki parçanın dolabınla kaç kombin yaptığını gör."
+    ],
+    [
+     "Planlayıcı ve bavul listesi",
+     "Haftanın kombinleri; seyahate en az kıyafetle bavul."
+    ]
+   ],
+   "diller": "TR · EN · RU · UZ · ZH · KO",
+   "gizlilik": "https://aliyuksekal.github.io/gizlilik/kombinle-gizlilik.html"
+  },
+  "com.benim.sinavhocasi": {
+   "slug": "sinav-hocasi",
+   "ad": "Sınav Hocası",
+   "kat": "Eğitim",
+   "tur": "uygulama",
+   "ac": "#4FB3FF",
+   "slogan": "Çocuğunun kendi ders kitabından sorular. Cevabı kendi cümlesiyle yazsın, hoca değerlendirsin.",
+   "ozet": "Ders kitabı sayfasının fotoğrafını çek; Sınav Hocası soru sorsun, cevabı değerlendirsin, veliye rapor versin.",
+   "aciklama": "Öğrenci ders kitabının sayfasını fotoğraflar ya da PDF ekler; Sınav Hocası o sayfadan sorular hazırlar. Öğrenci cevabını <strong>kendi cümleleriyle</strong> yazar, uygulama anlayıp anlamadığını değerlendirir. Aynı uygulama veli telefonunda <strong>Veli modu</strong>nda açılır ve ilerlemeyi buluttan görür. Reklam yoktur.",
+   "ozellik": [
+    [
+     "Kendi kitabından soru",
+     "Fotoğraf, galeri ya da PDF; sorular o sayfadan gelir."
+    ],
+    [
+     "Cümleyle cevap",
+     "Test değil; çocuk anladığını kendi cümlesiyle anlatır."
+    ],
+    [
+     "Öğrenci ve Veli modu",
+     "Tek uygulama, iki telefon; ilerleme bulutta eşitlenir."
+    ],
+    [
+     "Reklamsız",
+     "Çocukların karşısına uygunsuz hiçbir şey çıkmaz."
+    ],
+    [
+     "Temalar",
+     "Otomatik, açık, koyu, AMOLED ve turkuaz."
+    ],
+    [
+     "Paylaş",
+     "Soruları sınıf ve veli gruplarıyla paylaş."
+    ]
+   ],
+   "diller": "TR · EN · RU · UZ · ZH · KO",
+   "gizlilik": "https://aliyuksekal.github.io/sinav-hocasi/gizlilik.html"
+  },
+  "com.benim.yevmiyedefteri": {
+   "slug": "yevmiye-defteri",
+   "ad": "Yevmiye Defteri",
+   "kat": "İş · Tarım · İnşaat",
+   "tur": "uygulama",
+   "ac": "#2FC4A8",
+   "slogan": "Şantiye, tarla, bahçe, atölye: ekibinin yevmiye defteri cebinde.",
+   "ozet": "Proje proje kayıt; yevmiye, avans, ödeme ve kalan bakiye tek bakışta.",
+   "aciklama": "Yevmiye Defteri, çalıştırdığın ekibin yevmiye, avans ve ödeme hesabını <strong>kâğıt deftere gerek kalmadan</strong> telefonda tutar. Şantiye, tadilat, tarla, bahçe ya da atölye; proje proje kayıt tutar, kimin kaç gün çalıştığını, ne aldığını ve ne alacağını gösterir. <strong>İnternet gerekmez</strong>, hesap açmak gerekmez; kayıtlar senin telefonunda kalır.",
+   "ozellik": [
+    [
+     "Proje proje kayıt",
+     "Her işin çalışanları ve hesabı ayrı."
+    ],
+    [
+     "Tek dokunuşla gün",
+     "Tam ya da yarım gün; geçmiş tarih de olur."
+    ],
+    [
+     "Avans, ödeme, dekont",
+     "Nakit, havale ya da diğer; açıklama ve dekont fişte görünür."
+    ],
+    [
+     "Hesap kapat ve mühürle",
+     "Biten hesap kilitlenir, değiştirilemez."
+    ],
+    [
+     "Hesabı paylaş",
+     "Özet ve PDF fiş WhatsApp’tan anında gider."
+    ],
+    [
+     "Yedek ve koyu mod",
+     "Google Drive yedeği, yedek hatırlatıcı, koyu mod."
+    ]
+   ],
+   "diller": "TR · EN",
+   "gizlilik": "https://aliyuksekal.github.io/gizlilik/yevmiye-defteri-gizlilik.html"
+  },
+  "com.benim.ormankesimilanlari": {
+   "slug": "orman-kesim-ilanlari",
+   "ad": "Orman Kesim & Nakliye İlanları",
+   "kat": "İş ilanları · Ormancılık",
+   "tur": "uygulama",
+   "ac": "#E3A33C",
+   "slogan": "Kesim, sürütme, istif ve nakliye: ekip bul, iş bul, güvenle anlaş.",
+   "ozet": "Orman işlerinde çalışan ekiplerle iş verenleri buluşturan ilan uygulaması.",
+   "aciklama": "Orman Kesim İlanları, orman işlerinde çalışan ekiplerle iş verenleri buluşturur. <strong>Kesim, sürütme, istif, yükleme ve tomruk nakliyesi</strong> için ilan ver, iş bul, mesajlaş ve şartlarda anlaş. Telefon numarası ya da e-posta istenmez; kayıt bir dakika sürer.",
+   "ozellik": [
+    [
+     "İlan ara, yakınını gör",
+     "İl, konaklama, hesap kesim ve iş türüne göre."
+    ],
+    [
+     "Kayıtlı arama ve acil iş",
+     "Uyan ilan çıkınca, ilinde acil iş olunca bildirim."
+    ],
+    [
+     "Uygulama içi mesaj",
+     "Şartlarda anlaş; telefon numarası paylaşımı engellenir."
+    ],
+    [
+     "Karşılıklı puan",
+     "İş bitince puan ver, puan al; referansların kişi kartında."
+    ],
+    [
+     "İş verenler için",
+     "Fotoğraflı ilan, görüntülenme takibi, reklam, acil ilan, İşveren Pro."
+    ],
+    [
+     "OGM duyuruları",
+     "Orman Genel Müdürlüğü duyuruları kaynağıyla birlikte."
+    ]
+   ],
+   "diller": "TR · EN · RU",
+   "gizlilik": ""
+  },
+  "com.benim.agiryuk": {
+   "slug": "drop-zero",
+   "ad": "Drop Zero: Heavy Hauler",
+   "kat": "Oyun · Sürüş",
+   "tur": "oyun",
+   "ac": "#FF7A3D",
+   "slogan": "Yokuşlar dik, yük ağır. Kasadakini düşürmeden teslim et.",
+   "ozet": "Fizik tabanlı yük taşıma oyunu: kamyon, tır, otobüs; Ay’dan volkana 9 harita.",
+   "aciklama": "Drop Zero’da amaç hız değil, <strong>yükü düşürmemek</strong>. Kasana sandık, odun istifi ya da yolcu al; yokuşlarda, çukurlarda, buzda dengeyi koru. Altınla aracını geliştir, jetonla yeni kamyonlar, dorseli tırlar ve otobüsler al.",
+   "ozellik": [
+    [
+     "Gerçek fizik",
+     "Süspansiyon, eklem, yük ağırlığı; her teslimat farklı."
+    ],
+    [
+     "9 harita",
+     "Köy, Şehirlerarası, Otobüs Hattı, Ay, Uzay, Çöl, Kutup, Volkan, Maden."
+    ],
+    [
+     "Araç garajı",
+     "6x6 ve 6x4 kamyonlar, dorseli tır, 4 otobüs."
+    ],
+    [
+     "Yükler",
+     "Sandık, odun istifi, yolcular."
+    ],
+    [
+     "Kurtarma",
+     "Sıkışınca geriden devam."
+    ],
+    [
+     "6 dil, tema",
+     "Sistem, koyu ya da açık tema."
+    ]
+   ],
+   "diller": "TR · EN · RU · UZ · ZH · KO",
+   "gizlilik": "https://aliyuksekal.github.io/drop-zero/gizlilik.html"
+  }
+ }
+}
