@@ -216,7 +216,43 @@ def main():
     os.environ['SITE_CIKTI'] = CIKTI
     exec(compile(open(os.path.join(KOK, 'sablon.py'), encoding='utf-8').read(), 'sablon.py', 'exec'), {'__name__': 'sablon'})
     goreli_yap(CIKTI)
-    print(f'Site hazır: {len(UYG)} uygulama → {CIKTI}')
+    surum = surum_isle(CIKTI)
+    canli = os.environ.get('CANLI_KLASOR')
+    if canli: canli_kopya(CIKTI, canli, surum)
+    print(f'Site hazır: {len(UYG)} uygulama, sürüm {surum[:10]} → {CIKTI}')
+
+
+def sayfalar(kok):
+    return sorted(os.path.relpath(os.path.join(d, f), kok).replace(os.sep, '/') for d, _, fs in os.walk(kok) for f in fs if f.endswith('.html'))
+
+
+def surum_isle(kok):
+    """Tüm dosyalardan sürüm parmak izi çıkarır ve her sayfaya gömer (canlı yenileme bununla karşılaştırır)."""
+    import hashlib
+    h = hashlib.sha256()
+    for d, _, fs in sorted(os.walk(kok)):
+        for f in sorted(fs):
+            p = os.path.join(d, f); h.update(os.path.relpath(p, kok).encode()); h.update(open(p, 'rb').read())
+    surum = h.hexdigest()[:20]
+    liste = sayfalar(kok)
+    for sayfa in liste:
+        yol = os.path.join(kok, sayfa); on = '../' * sayfa.count('/') or './'
+        bilgi = json.dumps({'surum': surum, 'sayfa': sayfa, 'kok': on, 'sayfalar': liste}, ensure_ascii=False)
+        s = open(yol, encoding='utf-8').read().replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<script>window.MATALI=' + bilgi + '</script>', 1)
+        open(yol, 'w', encoding='utf-8').write(s)
+    return surum
+
+
+def canli_kopya(kok, hedef, surum):
+    """GitHub Pages'te duran güncel kopya: matali.com.tr içeriğini buradan yeniler. Arama motorları dizine eklemez."""
+    shutil.rmtree(hedef, ignore_errors=True); shutil.copytree(kok, hedef)
+    for sayfa in sayfalar(hedef):
+        yol = os.path.join(hedef, sayfa)
+        s = open(yol, encoding='utf-8').read().replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex">', 1)
+        open(yol, 'w', encoding='utf-8').write(s)
+    json.dump({'surum': surum, 'zaman': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'sayfalar': sayfalar(hedef)},
+              open(os.path.join(hedef, 'surum.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+    open(os.path.join(hedef, '.nojekyll'), 'w').close()
 
 
 def goreli_yap(kok):

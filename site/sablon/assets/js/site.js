@@ -15,6 +15,8 @@
   function kay(){if(bar)bar.classList.toggle('kaydi',scrollY>8)}
   addEventListener('scroll',kay,{passive:true});kay();
 
+
+  function icerikBaslat(){
   // belirme
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('gor');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
@@ -41,7 +43,7 @@
     function oynat(){
       var s=satirlar[i%satirlar.length],k=0,yaz='';
       (function harf(){
-        if(k<=s.k.length){term.innerHTML='<span class="p">$</span> <span class="k">'+esc(s.k.slice(0,k))+'</span><span class="cur"></span>';k++;setTimeout(harf,38+Math.random()*40)}
+        if(!term.isConnected)return;if(k<=s.k.length){term.innerHTML='<span class="p">$</span> <span class="k">'+esc(s.k.slice(0,k))+'</span><span class="cur"></span>';k++;setTimeout(harf,38+Math.random()*40)}
         else{setTimeout(function(){var ek=new Array(Math.max(0,3-s.c.length)+1).join('\n');term.innerHTML='<span class="p">$</span> <span class="k">'+esc(s.k)+'</span>\n'+s.c.slice(0,3).map(function(c){return'<span class="ok">✓</span> '+esc(c)}).join('\n')+ek+'\n<span class="p">$</span> <span class="cur"></span>';i++;setTimeout(oynat,3200)},350)}
       })();
     }
@@ -81,8 +83,44 @@
     isik.querySelector('.onc').addEventListener('click',function(e){e.stopPropagation();goster(idx-1)});
     isik.querySelector('.snr').addEventListener('click',function(e){e.stopPropagation();goster(idx+1)});
     isik.addEventListener('click',function(e){if(e.target===isik)kapat()});
-    addEventListener('keydown',function(e){if(!isik.classList.contains('acik'))return;if(e.key==='Escape')kapat();if(e.key==='ArrowLeft')goster(idx-1);if(e.key==='ArrowRight')goster(idx+1)});
+    if(window.__isikTus)removeEventListener('keydown',window.__isikTus);window.__isikTus=function(e){if(!isik.classList.contains('acik'))return;if(e.key==='Escape')kapat();if(e.key==='ArrowLeft')goster(idx-1);if(e.key==='ArrowRight')goster(idx+1)};addEventListener('keydown',window.__isikTus);
     var x0=null;isik.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
     isik.addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)goster(idx+(d<0?1:-1));x0=null});
   }
+  }
+  icerikBaslat();
+
+  // Google Play'den her gün güncellenen kopya: aliyuksekal.github.io/site-canli
+  // Bu sayfanın sürümü eskiyse içerik oradan yenilenir; hosting'e tekrar dosya yüklemek gerekmez.
+  var CANLI=window.MATALI_CANLI||'https://aliyuksekal.github.io/site-canli/', M=window.MATALI;
+  function canliYenile(){
+    if(!M||!window.fetch||!window.DOMParser||location.href.indexOf(CANLI)===0)return;
+    fetch(CANLI+'surum.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(v){
+      if(!v||!v.surum||v.surum===M.surum)return;
+      if((v.sayfalar||[]).indexOf(M.sayfa)<0)return;
+      return fetch(CANLI+M.sayfa,{cache:'no-store'}).then(function(r){return r.ok?r.text():null}).then(function(h){
+        if(!h)return;
+        var d=new DOMParser().parseFromString(h,'text/html'),taban=CANLI+M.sayfa,burasi=location.href;
+        var bilinen={};(M.sayfalar||[]).forEach(function(p){bilinen[p]=1});
+        ['main','footer'].forEach(function(etiket){
+          var yeni=d.querySelector(etiket),eski=document.querySelector(etiket);if(!yeni||!eski)return;
+          yeni.querySelectorAll('[src],[href],[data-buyuk]').forEach(function(el){
+            ['src','href','data-buyuk'].forEach(function(a){
+              var x=el.getAttribute(a);if(!x||/^(#|mailto:|tel:|https?:|data:)/.test(x))return;
+              var mutlak=new URL(x,taban).href;
+              if(a==='href'&&/\.html(#.*)?$/.test(mutlak)&&mutlak.indexOf(CANLI)===0){
+                var yol=mutlak.slice(CANLI.length).split('#')[0];
+                if(bilinen[yol]){el.setAttribute(a,new URL(M.kok+mutlak.slice(CANLI.length),burasi).href);return}
+              }
+              el.setAttribute(a,mutlak);
+            });
+          });
+          yeni.querySelectorAll('.bel').forEach(function(e){e.classList.add('gor')});
+          eski.innerHTML=yeni.innerHTML;
+        });
+        icerikBaslat();
+      });
+    }).catch(function(){});
+  }
+  canliYenile();
 })();
