@@ -122,7 +122,8 @@ def tur_bul(m):
     return 'yeni'
 
 
-def notu_isle(notlar, pk, p):
+def notu_isle(notlar, pk, p, eski=None):
+    if eski and (eski.get('yenilikler') or '') == (p.get('yenilikler') or ''): return False   # Play'deki metin değişmedi
     satirlar = [re.sub(r'^[\s•\-–*✓✔·]+', '', x).strip() for x in (p.get('yenilikler') or '').split('\n')]
     satirlar = [re.sub(r'^(Yeni|New)\s*:\s*', '', x) for x in satirlar if len(x) > 2][:8]
     if not satirlar or not p.get('guncel'): return False
@@ -202,7 +203,7 @@ def main():
                 if w > h: n += 1; webp(png, os.path.join(CIKTI, 'assets/img', v['slug'], f'ekran-{n}.webp'), 960, 80)
             u['yatay'] = n > 0
         u['ekran'] = n
-        if notu_isle(notlar, pk, p): print('  + yeni sürüm notu:', v['ad'], p['guncel'])
+        if notu_isle(notlar, pk, p, onceki.get(pk)): print('  + yeni sürüm notu:', v['ad'], p['guncel'])
         u['notlar'] = [tuple(x[:3]) + ([tuple(m) for m in x[3]],) for x in notlar.get(pk, [])] or [(u['guncel'], '', 'Google Play’de', [('yeni', 'Uygulama Google Play’de yayında')])]
         UYG.append(u)
 
