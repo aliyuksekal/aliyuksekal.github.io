@@ -47,6 +47,7 @@ def bas(baslik, aciklama, yol, ac=None, ogimg='/assets/img/og.png'):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9672960376821171" crossorigin="anonymous"></script>
 <title>{E(baslik)}</title>
 <meta name="description" content="{E(aciklama)}">
 <link rel="canonical" href="{SITE}{yol}">
@@ -385,5 +386,6 @@ open(os.path.join(OUT, 'favicon.svg'), 'w').write(fav)
 # sitemap + robots
 urls = ['/', '/surum-notlari/'] + [f'/uygulama/{u["slug"]}/' for u in UYG]
 open(os.path.join(OUT, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{SITE}{x}</loc></url>' for x in urls) + '</urlset>\n')
+open(os.path.join(OUT, 'ads.txt'), 'w').write('google.com, pub-9672960376821171, DIRECT, f08c47fec0942fa0\n')
 open(os.path.join(OUT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n')
 print('derlendi:', len(urls), 'sayfa')
