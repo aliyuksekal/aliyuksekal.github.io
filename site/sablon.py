@@ -39,7 +39,26 @@ IC = {
 PLAY_DEV = 'https://play.google.com/store/apps/dev?id=4665132935886923995'
 EPOSTA = 'matali.truz@gmail.com'
 
-def bas(baslik, aciklama, yol, ac=None, ogimg='/assets/img/og.png'):
+# Arama başlıkları: insanlar uygulamanın adını bilmeden ne yaptığını arar.
+ARAMA = {
+    'iyiyim': 'Yakınların için “İyi misin?” uygulaması',
+    'apk-atolyesi': 'Telefonda HTML’den APK ve AAB yapma',
+    'kombinle': 'Kombin önerme ve dijital gardırop uygulaması',
+    'orman-yevmiye': 'Orman işçisi yevmiye ve avans takibi',
+    'sinav-hocasi': 'Ders kitabından soru soran çalışma uygulaması',
+    'orman-kesim-ilanlari': 'Orman işi ve nakliye ilanları',
+    'drop-zero': 'Kamyon ve tır yük taşıma oyunu',
+    'yevmiye-defteri': 'Yevmiye, avans ve ödeme takip uygulaması',
+}
+
+def play_link(u):
+    """Siteden gelen yüklemeler Play Console'da utm_source=matali-site olarak görünür."""
+    return f'{u["play"]}&amp;referrer=utm_source%3Dmatali-site%26utm_medium%3Dweb%26utm_campaign%3D{u["slug"]}'
+
+def ld(veri):
+    return '<script type="application/ld+json">' + json.dumps(veri, ensure_ascii=False).replace('<', '\\u003c') + '</script>\n'
+
+def bas(baslik, aciklama, yol, ac=None, ogimg='/assets/img/og.png', veri=None):
     tc = '#07080C'
     stil = f' style="--ac:{ac}"' if ac else ''
     return f'''<!doctype html>
@@ -65,7 +84,7 @@ def bas(baslik, aciklama, yol, ac=None, ogimg='/assets/img/og.png'):
 <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script>try{{var t=localStorage.getItem('matali-tema');if(t)document.documentElement.setAttribute('data-tema',t)}}catch(e){{}}</script>
 <link rel="stylesheet" href="/assets/css/site.css">
-</head>
+{ld(veri) if veri else ""}</head>
 <body{stil}>
 <a class="skip" href="#icerik">İçeriğe geç</a>
 <header class="bar"><div class="wrap">
@@ -94,7 +113,7 @@ def son():
     </div>
     <div><h5>UYGULAMALAR</h5>{uyg_link}<a href="/#uygulamalar">Tümü →</a></div>
     <div><h5>GİZLİLİK</h5>{giz}</div>
-    <div><h5>MATALİ</h5><a href="/surum-notlari/">Sürüm notları</a><a href="{PLAY_DEV}" rel="noopener">Google Play</a><a href="mailto:{EPOSTA}">{EPOSTA}</a><a href="https://aliyuksekal.github.io/app-ads.txt">app-ads.txt</a></div>
+    <div><h5>MATALİ</h5><a href="/surum-notlari/">Sürüm notları</a><a href="{PLAY_DEV}" rel="noopener">Google Play</a><a href="mailto:{EPOSTA}">{EPOSTA}</a><a href="{SITE}/app-ads.txt">app-ads.txt</a></div>
   </div>
   <div class="telif"><span>© 2026 matali · matali.com.tr</span><span class="mono">$ matali build --sade --güçlü --koyu-mod</span></div>
 </div></footer>
@@ -191,7 +210,8 @@ def ana():
     serit_ogeler = ''.join(f'<a href="/uygulama/{u["slug"]}/" aria-label="{E(u["ad"])}" tabindex="-1">{ikon_img(u, False)}</a>' for u in UYG)
     notlar = ''.join(not_html(*n) for n in tum_notlar()[:5])
     sayim = {'hepsi': len(UYG) + len(YAKINDA), 'uygulama': n_uyg, 'oyun': n_oyun, 'yakinda': len(YAKINDA)}
-    h = bas('matali — Basit uygulamalar. Güçlü işler.', 'matali: İyiyim, Kombinle, APK Atölyesi, Orman Yevmiye Defteri, Orman Kesim İlanları, Sınav Hocası ve Yevmiye Defteri. Google Play’de sade, güçlü, koyu modlu Android uygulamaları.', '/')
+    h = bas('matali — Yevmiye takibi, kombin, ders çalışma uygulamaları', 'Yevmiye ve avans takibi, kombin önerisi, ders çalışma, APK yapma ve daha fazlası: Google Play’de sade, koyu modlu matali Android uygulamaları.', '/', veri={
+        '@context': 'https://schema.org', '@type': 'Organization', 'name': 'matali', 'url': SITE + '/', 'logo': SITE + '/assets/img/apple-touch-icon.png', 'email': EPOSTA, 'sameAs': [PLAY_DEV]})
     h += f'''
 <section class="hero"><div class="izgara"></div><div class="wrap hero-ic">
   <div>
@@ -294,7 +314,12 @@ def uyg_sayfa(u):
     ilk_hucre = (f'<div><small>Son sürüm</small><b>v{E(son_not[1])}</b></div>' if son_not[1] else f'<div><small>Güncelleme sayısı</small><b>{len(u["notlar"])}</b></div>')
     diger = ''.join(f'<a href="/uygulama/{o["slug"]}/">{ikon_img(o, False)}<div><b>{E(o["ad"])}</b><span>{E(o["kat"])}</span></div></a>' for o in (UYG[(by_i + k) % len(UYG)] for k in range(1, 5)))
     giz = f'<a class="dug dug-cer" href="{u["gizlilik"]}">Gizlilik politikası</a>' if u['gizlilik'] else ''
-    h = bas(f'{u["ad"]} — matali', f'{u["ad"]}: {u["ozet"]}', f'/uygulama/{u["slug"]}/', ac=u['ac'])
+    ara = ARAMA.get(u['slug'])
+    yol = f'/uygulama/{u["slug"]}/'
+    h = bas(f'{u["ad"]}: {ara} | matali' if ara else f'{u["ad"]} — matali', f'{u["ad"]}: {u["ozet"]}', yol, ac=u['ac'], veri={
+        '@context': 'https://schema.org', '@type': 'MobileApplication', 'name': u['ad'], 'description': u['ozet'], 'operatingSystem': 'Android',
+        'applicationCategory': 'GameApplication' if u['tur'] == 'oyun' else 'MobileApplication', 'url': SITE + yol, 'installUrl': u['play'],
+        'image': SITE + img(u['ikon']), 'author': {'@type': 'Organization', 'name': 'matali', 'url': SITE + '/'}})
     h += f'''
 <section class="u-hero"><div class="wrap">
   <nav class="kirinti" aria-label="Konum"><a href="/">matali</a><span>/</span><a href="/#uygulamalar">Uygulamalar</a><span>/</span><span>{E(u["ad"])}</span></nav>
@@ -307,7 +332,7 @@ def uyg_sayfa(u):
     </div>
   </div>
   <div class="u-eylem bel">
-    <a class="dug dug-play" href="{u["play"]}" rel="noopener">{IC["play"]}<span><small>Hemen indir</small><b>Google Play</b></span></a>
+    <a class="dug dug-play" href="{play_link(u)}" rel="noopener">{IC["play"]}<span><small>Hemen indir</small><b>Google Play</b></span></a>
     <a class="dug dug-cer" href="#surum-notlari">Sürüm notları</a>
     {giz}
   </div>
@@ -386,6 +411,11 @@ open(os.path.join(OUT, 'favicon.svg'), 'w').write(fav)
 # sitemap + robots
 urls = ['/', '/surum-notlari/'] + [f'/uygulama/{u["slug"]}/' for u in UYG]
 open(os.path.join(OUT, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{SITE}{x}</loc></url>' for x in urls) + '</urlset>\n')
-open(os.path.join(OUT, 'ads.txt'), 'w').write('google.com, pub-9672960376821171, DIRECT, f08c47fec0942fa0\n')
+for ad in ('ads.txt', 'app-ads.txt'):
+    open(os.path.join(OUT, ad), 'w').write('google.com, pub-9672960376821171, DIRECT, f08c47fec0942fa0\n')
+open(os.path.join(OUT, 'llms.txt'), 'w', encoding='utf-8').write(
+    '# matali\n\n> Bağımsız geliştirici matali’nin Android uygulamaları. Hepsi Google Play’de.\n\n## Uygulamalar\n\n'
+    + ''.join(f'- [{u["ad"]}]({SITE}/uygulama/{u["slug"]}/): {u["ozet"]}\n' for u in UYG)
+    + f'\n## İletişim\n\n- {EPOSTA}\n')
 open(os.path.join(OUT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n')
 print('derlendi:', len(urls), 'sayfa')
