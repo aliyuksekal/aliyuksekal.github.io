@@ -1,0 +1,18 @@
+# matali
+
+> Bağımsız geliştirici matali’nin Android uygulamaları. Hepsi Google Play’de.
+
+## Uygulamalar
+
+- [İyiyim](https://matali.com.tr/uygulama/iyiyim/): Yakınlarına “İyi misin?” diye sor; cevap gelmezse telefonun yüksek sesle seni uyarır.
+- [APK Atölyesi](https://matali.com.tr/uygulama/apk-atolyesi/): HTML’ini yapıştır ya da fikrini yaz; telefonunda imzalı APK ve AAB çıksın.
+- [Kombinle](https://matali.com.tr/uygulama/kombinle/): Kıyafetlerinin fotoğrafını çek; Kombinle havaya, ortama ve tarzına uygun kombini hazırlasın.
+- [Orman Yevmiye Defteri](https://matali.com.tr/uygulama/orman-yevmiye/): Bölme bölme kayıt; kimin kaç gün çalıştığı, ne aldığı, ne alacağı tek bakışta.
+- [Sınav Hocası](https://matali.com.tr/uygulama/sinav-hocasi/): Ders kitabı sayfasının fotoğrafını çek; Sınav Hocası soru sorsun, cevabı değerlendirsin, veliye rapor versin.
+- [Orman Kesim & Nakliye İlanları](https://matali.com.tr/uygulama/orman-kesim-ilanlari/): Orman işlerinde çalışan ekiplerle iş verenleri buluşturan ilan uygulaması.
+- [Drop Zero: Heavy Hauler](https://matali.com.tr/uygulama/drop-zero/): Fizik tabanlı yük taşıma oyunu: kamyon, tır, otobüs; Ay’dan volkana 9 harita.
+- [Yevmiye Defteri](https://matali.com.tr/uygulama/yevmiye-defteri/): Proje proje kayıt; yevmiye, avans, ödeme ve kalan bakiye tek bakışta.
+
+## İletişim
+
+- matali.truz@gmail.com
