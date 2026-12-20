@@ -7,7 +7,8 @@
   "com.benim.sinavhocasi",
   "com.benim.ormankesimilanlari",
   "com.benim.agiryuk",
-  "com.benim.yevmiyedefteri"
+  "com.benim.yevmiyedefteri",
+  "com.benim.namazasistani"
  ],
  "uygulamalar": {
   "com.matali.iyiyim": {
@@ -313,6 +314,44 @@
    ],
    "diller": "TR · EN · RU · UZ · ZH · KO",
    "gizlilik": "https://aliyuksekal.github.io/drop-zero/gizlilik.html"
+  },
+  "com.benim.namazasistani": {
+   "slug": "sesli-i-mam-namaz-ezan-kible",
+   "ad": "Sesli İmam: Namaz, Ezan, Kıble",
+   "kat": "Yaşam Tarzı",
+   "tur": "uygulama",
+   "ac": "#3d642d",
+   "slogan": "Sesli İmam: Namaz, Ezan, Kıble",
+   "ozet": "",
+   "aciklama": "Sesli İmam, namazı adım adım sesli kıldıran, büyüklerimiz düşünülerek hazırlanmış bir namaz rehberidir. Namaz vakitleri, ezan, kıble pusulası, zikirmatik, Kur&#x27;an-ı Kerim ve tesbihat tek uygulamada.",
+   "ozellik": [
+    [
+     "SESLİ İMAM (İMAMLA KIL)",
+     "SESLİ İMAM (İMAMLA KIL)"
+    ],
+    [
+     "NAMAZ VAKİTLERİ VE EZAN",
+     "NAMAZ VAKİTLERİ VE EZAN"
+    ],
+    [
+     "KUR'AN-I KERİM",
+     "KUR'AN-I KERİM"
+    ],
+    [
+     "TESBİHAT VE ZİKİRMATİK",
+     "TESBİHAT VE ZİKİRMATİK"
+    ],
+    [
+     "RAMAZAN VE KANDİLLER",
+     "RAMAZAN VE KANDİLLER"
+    ],
+    [
+     "KIBLE PUSULASI",
+     "KIBLE PUSULASI"
+    ]
+   ],
+   "diller": "TR",
+   "gizlilik": ""
   }
  }
 }

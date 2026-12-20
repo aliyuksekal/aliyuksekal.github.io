@@ -663,5 +663,34 @@
     ]
    ]
   ]
+ ],
+ "com.benim.namazasistani": [
+  [
+   "2026-12-16",
+   "",
+   "Dua sesleri namazı kıldıran hocanın",
+   [
+    [
+     "yeni",
+     "Dua sesleri namazı kıldıran hocanın sesiyle yenilendi"
+    ],
+    [
+     "iyi",
+     "Uygulamada artık hiç kadın sesi yok"
+    ],
+    [
+     "yeni",
+     "Konum için yalnızca yaklaşık konum kullanılıyor"
+    ],
+    [
+     "yeni",
+     "Abonelik ekranı sadeleştirildi"
+    ],
+    [
+     "duz",
+     "Küçük hata düzeltmeleri"
+    ]
+   ]
+  ]
  ]
 }
