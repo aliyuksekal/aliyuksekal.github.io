@@ -12,7 +12,7 @@
 - [Orman Kesim & Nakliye İlanları](https://matali.com.tr/uygulama/orman-kesim-ilanlari/): Orman işlerinde çalışan ekiplerle iş verenleri buluşturan ilan uygulaması.
 - [Drop Zero: Heavy Hauler](https://matali.com.tr/uygulama/drop-zero/): Fizik tabanlı yük taşıma oyunu: kamyon, tır, otobüs; Ay’dan volkana 9 harita.
 - [Yevmiye Defteri](https://matali.com.tr/uygulama/yevmiye-defteri/): Proje proje kayıt; yevmiye, avans, ödeme ve kalan bakiye tek bakışta.
-- [Sesli İmam: Namaz, Ezan, Kıble](https://matali.com.tr/uygulama/sesli-i-mam-namaz-ezan-kible/): 
+- [Sesli İmam: Namaz, Ezan, Kıble](https://matali.com.tr/uygulama/sesli-i-mam-namaz-ezan-kible/): İmam sesiyle adım adım namaz, ezan vakitleri, kıble, zikirmatik ve Kur’an; büyüklerimiz için büyük yazılı, 12 dilde.
 
 ## İletişim
 
