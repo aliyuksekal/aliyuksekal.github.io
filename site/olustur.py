@@ -138,6 +138,21 @@ def notu_isle(notlar, pk, p, eski=None):
     return True
 
 
+DIL_KOD = [('türkçe', 'TR'), ('ingilizce', 'EN'), ('rusça', 'RU'), ('özbekçe', 'UZ'), ('kiril', 'ЎЗ'), ('çince', 'ZH'), ('korece', 'KO'),
+           ('hintçe', 'HI'), ('arapça', 'AR'), ('endonezce', 'ID'), ('malayca', 'MS'), ('urduca', 'UR'), ('bengalce', 'BN'), ('almanca', 'DE'),
+           ('fransızca', 'FR'), ('ispanyolca', 'ES'), ('portekizce', 'PT'), ('italyanca', 'IT'), ('japonca', 'JA'), ('farsça', 'FA')]
+
+
+def dil_bul(metin):
+    """Play açıklamasında dillerin sayıldığı satırdan dil kodlarını çıkarır; yoksa yalnız Türkçe."""
+    en = []
+    for satir in metin.split('\n'):
+        k = satir.replace('İ', 'i').replace('I', 'ı').lower()
+        kod = [c for ad, c in DIL_KOD if ad in k]
+        if len(kod) > len(en): en = kod
+    return ' · '.join(en if len(en) > 1 else ['TR'])
+
+
 def otomatik_veri(pk, p, ikon_png):
     """Play'e yeni eklenen uygulama: metinler Play'den gelir."""
     madde = []
@@ -150,9 +165,9 @@ def otomatik_veri(pk, p, ikon_png):
             madde.append([a.strip(), b.strip()])
     paragraflar = [x.strip() for x in p.get('aciklama', '').split('\n\n') if x.strip()]
     return {'slug': slug_yap(p['ad']), 'ad': p['ad'], 'kat': p['kategori'], 'tur': 'oyun' if p.get('oyun') else 'uygulama',
-            'ac': renk(ikon_png), 'slogan': p.get('kisa') or p['ad'], 'ozet': (p.get('kisa') or '')[:160],
+            'ac': renk(ikon_png), 'slogan': p.get('kisa') or p['ad'], 'ozet': (p.get('kisa') or (paragraflar[0].split('. ')[0] if paragraflar else ''))[:160],
             'aciklama': html.escape(paragraflar[0] if paragraflar else p.get('kisa', '')), 'ozellik': madde[:6],
-            'diller': 'TR', 'gizlilik': ''}
+            'diller': dil_bul(p.get('aciklama', '')), 'gizlilik': ''}
 
 
 def webp(png, hedef, w, q=82):

@@ -189,11 +189,11 @@ def not_html(t, u, v, b, mad, uyg_goster=True):
 def ana():
     n_uyg = len([u for u in UYG if u['tur'] == 'uygulama'])
     n_oyun = len([u for u in UYG if u['tur'] == 'oyun'])
-    n_dil = len({d.strip() for u in UYG for d in u['diller'].split('·')})
+    n_dil = len({d.strip() for u in UYG for d in u['diller'].split('·')} - {'ЎЗ'})   # ЎЗ = Özbekçe Kiril, ayrı dil sayılmaz
     toplam_not = sum(len(u['notlar']) for u in UYG)
     term = json.dumps([
         {'k': 'matali build --sade --güçlü --koyu-mod', 'c': [f'{len(UYG)} uygulama Google Play’de', 'koyu mod: her ekranda açık', 'imza: Google Play hazır']},
-        {'k': 'matali diller --listele', 'c': ['TR · EN · RU · UZ', 'ZH · KO · HI · AR']},
+        {'k': 'matali diller --listele', 'c': ['TR · EN · RU · UZ', 'ZH · KO · HI · AR', 'ID · MS · UR · BN · DE · FR']},
         {'k': 'matali gizlilik --kontrol', 'c': ['gereksiz izin: yok', 'veriler: önce telefonunda']},
     ], ensure_ascii=False)
     by = {u['slug']: u for u in UYG}
@@ -270,7 +270,7 @@ def ana():
   <div class="bolum-bas"><div><p class="ust-etiket">03 — İLKELER</p><h2>Her uygulamada <span class="grad-tx">aynı söz.</span></h2></div><p>Hangi matali uygulamasını açarsan aç, bunlar hep orada.</p></div>
   <div class="bento">
     <div class="b1 bel"><div class="sim">{IC["ay2"]}</div><h3>Koyu mod, istisnasız</h3><p>Her uygulamada, her ekranda. İstersen açık tema, bazılarında simsiyah AMOLED.</p><div class="mod-onizle"><i class="m1"></i><i class="m2"></i><i class="m3"></i></div></div>
-    <div class="b2 bel"><div class="sim">{IC["dunya"]}</div><h3>Herkesin kendi dilinde</h3><p>Türkçe ile başlar, dünyaya açılır. Sağdan sola diller dahil.</p><div class="diller"><span>Türkçe</span><span>English</span><span>Русский</span><span>Oʻzbekcha</span><span>中文</span><span>한국어</span><span>العربية</span><span>हिन्दी</span></div></div>
+    <div class="b2 bel"><div class="sim">{IC["dunya"]}</div><h3>Herkesin kendi dilinde</h3><p>Türkçe ile başlar, dünyaya açılır. Sağdan sola diller dahil.</p><div class="diller"><span>Türkçe</span><span>English</span><span>Русский</span><span>Oʻzbekcha</span><span>中文</span><span>한국어</span><span>العربية</span><span>हिन्दी</span><span>Indonesia</span><span>Melayu</span><span>اردو</span><span>বাংলা</span><span>Deutsch</span><span>Français</span></div></div>
     <div class="b3 bel"><div class="sim">{IC["kalkan"]}</div><h3>Önce gizlilik</h3><p>Veriler mümkün olduğunca telefonunda kalır. Gereksiz izin istenmez, her uygulamanın açık bir gizlilik politikası vardır.</p></div>
     <div class="b4 bel"><div class="sim">{IC["tel"]}</div><h3>Yaşlı dostu</h3><p>Büyük düğmeler, sesli okuma, ana ekran widget’ları. Teknolojiyle arası iyi olmayanlar da rahat kullanır.</p></div>
     <div class="b5 bel"><div class="sim">{IC["yildiz"]}</div><h3>Adil fiyat</h3><p>Asıl işi gören özellikler ücretsiz. Pro ise gerçekten fark yaratan şeyler için; boğan reklam yok.</p></div>

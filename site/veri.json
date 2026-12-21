@@ -321,37 +321,37 @@
    "kat": "Yaşam Tarzı",
    "tur": "uygulama",
    "ac": "#3d642d",
-   "slogan": "Sesli İmam: Namaz, Ezan, Kıble",
-   "ozet": "",
+   "slogan": "Namazı adım adım, sesli kıldıran rehber.",
+   "ozet": "İmam sesiyle adım adım namaz, ezan vakitleri, kıble, zikirmatik ve Kur’an; büyüklerimiz için büyük yazılı, 12 dilde.",
    "aciklama": "Sesli İmam, namazı adım adım sesli kıldıran, büyüklerimiz düşünülerek hazırlanmış bir namaz rehberidir. Namaz vakitleri, ezan, kıble pusulası, zikirmatik, Kur&#x27;an-ı Kerim ve tesbihat tek uygulamada.",
    "ozellik": [
     [
-     "SESLİ İMAM (İMAMLA KIL)",
-     "SESLİ İMAM (İMAMLA KIL)"
+     "Sesli İmam",
+     "İmam niyetten selama kadar her adımı söyler; okuma hızını sen ayarlarsın."
     ],
     [
-     "NAMAZ VAKİTLERİ VE EZAN",
-     "NAMAZ VAKİTLERİ VE EZAN"
+     "Namaz vakitleri ve ezan",
+     "Bulunduğun yere göre vakitler, sonraki vakte kalan süre ve ezan sesi."
     ],
     [
-     "KUR'AN-I KERİM",
-     "KUR'AN-I KERİM"
+     "Kur’an-ı Kerim",
+     "114 surenin tamamı sesli; meal ekranda, istersen dinle."
     ],
     [
-     "TESBİHAT VE ZİKİRMATİK",
-     "TESBİHAT VE ZİKİRMATİK"
+     "Tesbihat ve zikirmatik",
+     "Namazdan sonra tesbihat imam sesiyle; büyük, kolay basılan zikirmatik."
     ],
     [
-     "RAMAZAN VE KANDİLLER",
-     "RAMAZAN VE KANDİLLER"
+     "Kıble ve Ramazan",
+     "Kıble pusulası, sahur ve iftar hatırlatıcısı, kandil geceleri."
     ],
     [
-     "KIBLE PUSULASI",
-     "KIBLE PUSULASI"
+     "Büyüklerimiz Modu",
+     "Büyük yazılar, sade ekran; dokunduğun yazı sesli okunur. İlaç hatırlatıcı da var."
     ]
    ],
-   "diller": "TR",
-   "gizlilik": ""
+   "diller": "TR · EN · AR · ID · MS · UR · BN · UZ · ЎЗ · DE · FR · RU",
+   "gizlilik": "https://aliyuksekal.github.io/sesli-imam/gizlilik.html"
   }
  }
 }
