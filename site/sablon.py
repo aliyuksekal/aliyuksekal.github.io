@@ -72,7 +72,7 @@ def bas(baslik, aciklama, yol, ac=None, ogimg='/assets/img/og.png', veri=None):
 <link rel="canonical" href="{SITE}{yol}">
 <meta name="theme-color" content="{tc}">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="matali">
+<meta property="og:site_name" content="Matali Studio">
 <meta property="og:title" content="{E(baslik)}">
 <meta property="og:description" content="{E(aciklama)}">
 <meta property="og:url" content="{SITE}{yol}">
@@ -88,7 +88,7 @@ def bas(baslik, aciklama, yol, ac=None, ogimg='/assets/img/og.png', veri=None):
 <body{stil}>
 <a class="skip" href="#icerik">İçeriğe geç</a>
 <header class="bar"><div class="wrap">
-  <a class="marka" href="/" aria-label="matali ana sayfa">{logo(sw=14)}<span>matali</span></a>
+  <a class="marka" href="/" aria-label="Matali Studio ana sayfa">{logo(sw=14)}<span>matali</span></a>
   <button class="menu-dug" aria-label="Menü" aria-expanded="false"><span></span></button>
   <nav class="nav" aria-label="Ana menü">
     <a href="/#uygulamalar"{' aria-current="page"' if yol.startswith('/uygulama') else ''}>Uygulamalar</a>
@@ -113,9 +113,9 @@ def son():
     </div>
     <div><h5>UYGULAMALAR</h5>{uyg_link}<a href="/#uygulamalar">Tümü →</a></div>
     <div><h5>GİZLİLİK</h5>{giz}</div>
-    <div><h5>MATALİ</h5><a href="/surum-notlari/">Sürüm notları</a><a href="{PLAY_DEV}" rel="noopener">Google Play</a><a href="mailto:{EPOSTA}">{EPOSTA}</a><a href="{SITE}/app-ads.txt">app-ads.txt</a></div>
+    <div><h5>MATALI STUDIO</h5><a href="/surum-notlari/">Sürüm notları</a><a href="{PLAY_DEV}" rel="noopener">Google Play</a><a href="mailto:{EPOSTA}">{EPOSTA}</a><a href="{SITE}/app-ads.txt">app-ads.txt</a></div>
   </div>
-  <div class="telif"><span>© 2026 matali · matali.com.tr</span><span class="mono">$ matali build --sade --güçlü --koyu-mod</span></div>
+  <div class="telif"><span>© 2026 Matali Studio · matali.com.tr</span><span class="mono">$ matali build --sade --güçlü --koyu-mod</span></div>
 </div></footer>
 <script src="/assets/js/site.js" defer></script>
 </body>
@@ -210,8 +210,8 @@ def ana():
     serit_ogeler = ''.join(f'<a href="/uygulama/{u["slug"]}/" aria-label="{E(u["ad"])}" tabindex="-1">{ikon_img(u, False)}</a>' for u in UYG)
     notlar = ''.join(not_html(*n) for n in tum_notlar()[:5])
     sayim = {'hepsi': len(UYG) + len(YAKINDA), 'uygulama': n_uyg, 'oyun': n_oyun, 'yakinda': len(YAKINDA)}
-    h = bas('matali — Yevmiye takibi, kombin, ders çalışma uygulamaları', 'Yevmiye ve avans takibi, kombin önerisi, ders çalışma, APK yapma ve daha fazlası: Google Play’de sade, koyu modlu matali Android uygulamaları.', '/', veri={
-        '@context': 'https://schema.org', '@type': 'Organization', 'name': 'matali', 'url': SITE + '/', 'logo': SITE + '/assets/img/apple-touch-icon.png', 'email': EPOSTA, 'sameAs': [PLAY_DEV]})
+    h = bas('Matali Studio — Yevmiye takibi, kombin, ders çalışma uygulamaları', 'Yevmiye ve avans takibi, kombin önerisi, ders çalışma, APK yapma ve daha fazlası: Google Play’de sade, koyu modlu Matali Studio Android uygulamaları.', '/', veri={
+        '@context': 'https://schema.org', '@type': 'Organization', 'name': 'Matali Studio', 'url': SITE + '/', 'logo': SITE + '/assets/img/apple-touch-icon.png', 'email': EPOSTA, 'sameAs': [PLAY_DEV]})
     h += f'''
 <section class="hero"><div class="izgara"></div><div class="wrap hero-ic">
   <div>
@@ -250,9 +250,9 @@ def ana():
   <div class="hikaye">
     <div class="hikaye-kart koyu bel">
       <p class="alinti">“Gündüz ormanda, akşam telefonda. Bu uygulamaların hepsi tek bir telefonla yapıldı.”</p>
-      <p>matali, bir kesimcinin kendi derdine çözüm aramasıyla başladı: ekibin yevmiyesini tutacak sade bir defter. Sonra sorular büyüdü. Yalnız yaşayan annem iyi mi? Çocuk kendi kitabından nasıl çalışır? Bilgisayarı olmayan biri nasıl uygulama yapar?</p>
+      <p>Matali Studio, bir kesimcinin kendi derdine çözüm aramasıyla başladı: ekibin yevmiyesini tutacak sade bir defter. Sonra sorular büyüdü. Yalnız yaşayan annem iyi mi? Çocuk kendi kitabından nasıl çalışır? Bilgisayarı olmayan biri nasıl uygulama yapar?</p>
       <p>Her soru bir uygulamaya dönüştü. Hepsi bir telefonda tasarlandı, telefonda derlendi, telefonda denendi.</p>
-      <div class="imza">{logo(sw=14)}<div>matali<small>Bağımsız Android geliştiricisi</small></div></div>
+      <div class="imza">{logo(sw=14)}<div>Matali Studio<small>Bağımsız Android geliştiricisi</small></div></div>
     </div>
     <div class="hikaye-kart bel">
       <p class="ust-etiket">NASIL ÇALIŞIYORUM</p>
@@ -267,7 +267,7 @@ def ana():
 </div></section>
 
 <section id="ilkeler"><div class="wrap">
-  <div class="bolum-bas"><div><p class="ust-etiket">03 — İLKELER</p><h2>Her uygulamada <span class="grad-tx">aynı söz.</span></h2></div><p>Hangi matali uygulamasını açarsan aç, bunlar hep orada.</p></div>
+  <div class="bolum-bas"><div><p class="ust-etiket">03 — İLKELER</p><h2>Her uygulamada <span class="grad-tx">aynı söz.</span></h2></div><p>Hangi Matali Studio uygulamasını açarsan aç, bunlar hep orada.</p></div>
   <div class="bento">
     <div class="b1 bel"><div class="sim">{IC["ay2"]}</div><h3>Koyu mod, istisnasız</h3><p>Her uygulamada, her ekranda. İstersen açık tema, bazılarında simsiyah AMOLED.</p><div class="mod-onizle"><i class="m1"></i><i class="m2"></i><i class="m3"></i></div></div>
     <div class="b2 bel"><div class="sim">{IC["dunya"]}</div><h3>Herkesin kendi dilinde</h3><p>Türkçe ile başlar, dünyaya açılır. Sağdan sola diller dahil.</p><div class="diller"><span>Türkçe</span><span>English</span><span>Русский</span><span>Oʻzbekcha</span><span>中文</span><span>한국어</span><span>العربية</span><span>हिन्दी</span><span>Indonesia</span><span>Melayu</span><span>اردو</span><span>বাংলা</span><span>Deutsch</span><span>Français</span></div></div>
@@ -316,10 +316,10 @@ def uyg_sayfa(u):
     giz = f'<a class="dug dug-cer" href="{u["gizlilik"]}">Gizlilik politikası</a>' if u['gizlilik'] else ''
     ara = ARAMA.get(u['slug'])
     yol = f'/uygulama/{u["slug"]}/'
-    h = bas(f'{u["ad"]}: {ara} | matali' if ara else f'{u["ad"]} — matali', f'{u["ad"]}: {u["ozet"]}', yol, ac=u['ac'], veri={
+    h = bas(f'{u["ad"]}: {ara} | Matali Studio' if ara else f'{u["ad"]} — Matali Studio', f'{u["ad"]}: {u["ozet"]}', yol, ac=u['ac'], veri={
         '@context': 'https://schema.org', '@type': 'MobileApplication', 'name': u['ad'], 'description': u['ozet'], 'operatingSystem': 'Android',
         'applicationCategory': 'GameApplication' if u['tur'] == 'oyun' else 'MobileApplication', 'url': SITE + yol, 'installUrl': u['play'],
-        'image': SITE + img(u['ikon']), 'author': {'@type': 'Organization', 'name': 'matali', 'url': SITE + '/'}})
+        'image': SITE + img(u['ikon']), 'author': {'@type': 'Organization', 'name': 'Matali Studio', 'url': SITE + '/'}})
     h += f'''
 <section class="u-hero"><div class="wrap">
   <nav class="kirinti" aria-label="Konum"><a href="/">matali</a><span>/</span><a href="/#uygulamalar">Uygulamalar</a><span>/</span><span>{E(u["ad"])}</span></nav>
@@ -370,7 +370,7 @@ def uyg_sayfa(u):
 def surum_sayfa():
     cipler = '<button class="cip" data-deger="hepsi" aria-pressed="true">Tümü</button>' + ''.join(f'<button class="cip" data-deger="{u["slug"]}" aria-pressed="false">{E(u["ad"])}</button>' for u in UYG)
     notlar = ''.join(not_html(*n) for n in tum_notlar())
-    h = bas('Sürüm notları — matali', 'matali uygulamalarının tüm sürüm notları: yeni özellikler, iyileştirmeler ve düzeltmeler.', '/surum-notlari/')
+    h = bas('Sürüm notları — Matali Studio', 'Matali Studio uygulamalarının tüm sürüm notları: yeni özellikler, iyileştirmeler ve düzeltmeler.', '/surum-notlari/')
     h += f'''
 <section class="s-bas"><div class="wrap">
   <p class="ust-etiket">SÜRÜM NOTLARI</p>
@@ -397,7 +397,7 @@ for u in UYG:
     yaz(f'/uygulama/{u["slug"]}/', uyg_sayfa(u))
 
 # 404
-h = bas('Sayfa bulunamadı — matali', 'Aradığın sayfa bulunamadı.', '/404.html')
+h = bas('Sayfa bulunamadı — Matali Studio', 'Aradığın sayfa bulunamadı.', '/404.html')
 h += f'''<section class="s-bas" style="padding:110px 0;text-align:center"><div class="wrap">
 <p class="mono" style="color:var(--mint)">$ matali bul --sayfa<br><span style="color:var(--coral)">✗ 404: böyle bir sayfa yok</span></p>
 <h1>Kaybolmuş <span class="grad-tx">gibisin.</span></h1><p style="margin:0 auto 30px">Belki taşındı, belki hiç yoktu. Ana sayfadan yeniden başlayalım.</p>
@@ -414,7 +414,7 @@ open(os.path.join(OUT, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding=
 for ad in ('ads.txt', 'app-ads.txt'):
     open(os.path.join(OUT, ad), 'w').write('google.com, pub-9672960376821171, DIRECT, f08c47fec0942fa0\n')
 open(os.path.join(OUT, 'llms.txt'), 'w', encoding='utf-8').write(
-    '# matali\n\n> Bağımsız geliştirici matali’nin Android uygulamaları. Hepsi Google Play’de.\n\n## Uygulamalar\n\n'
+    '# Matali Studio\n\n> Bağımsız geliştirici Matali Studio’nun Android uygulamaları. Hepsi Google Play’de.\n\n## Uygulamalar\n\n'
     + ''.join(f'- [{u["ad"]}]({SITE}/uygulama/{u["slug"]}/): {u["ozet"]}\n' for u in UYG)
     + f'\n## İletişim\n\n- {EPOSTA}\n')
 open(os.path.join(OUT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n')
