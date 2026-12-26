@@ -1,6 +1,6 @@
-# matali
+# Matali Studio
 
-> Bağımsız geliştirici matali’nin Android uygulamaları. Hepsi Google Play’de.
+> Bağımsız geliştirici Matali Studio’nun Android uygulamaları. Hepsi Google Play’de.
 
 ## Uygulamalar
 
