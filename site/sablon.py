@@ -88,7 +88,7 @@ def bas(baslik, aciklama, yol, ac=None, ogimg='/assets/img/og.png', veri=None):
 <body{stil}>
 <a class="skip" href="#icerik">İçeriğe geç</a>
 <header class="bar"><div class="wrap">
-  <a class="marka" href="/" aria-label="Matali Studio ana sayfa">{logo(sw=14)}<span>matali</span></a>
+  <a class="marka" href="/" aria-label="Matali Studio ana sayfa">{logo(sw=14)}<span style="white-space:nowrap">matali <span style="font-weight:500;color:var(--mu)">studio</span></span></a>
   <button class="menu-dug" aria-label="Menü" aria-expanded="false"><span></span></button>
   <nav class="nav" aria-label="Ana menü">
     <a href="/#uygulamalar"{' aria-current="page"' if yol.startswith('/uygulama') else ''}>Uygulamalar</a>
@@ -108,7 +108,7 @@ def son():
 <footer><div class="wrap">
   <div class="alt-izgara">
     <div>
-      <a class="marka" href="/">{logo(sw=14)}<span>matali</span></a>
+      <a class="marka" href="/">{logo(sw=14)}<span style="white-space:nowrap">matali <span style="font-weight:500;color:var(--mu)">studio</span></span></a>
       <p>Basit uygulamalar. Güçlü işler. Android için, telefonda tasarlanıp telefonda geliştirilen uygulamalar ve oyunlar.</p>
     </div>
     <div><h5>UYGULAMALAR</h5>{uyg_link}<a href="/#uygulamalar">Tümü →</a></div>
