@@ -413,10 +413,16 @@ urls = ['/', '/surum-notlari/'] + [f'/uygulama/{u["slug"]}/' for u in UYG]
 open(os.path.join(OUT, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{SITE}{x}</loc></url>' for x in urls) + '</urlset>\n')
 GOOGLE_SATIR = 'google.com, pub-9672960376821171, DIRECT, f08c47fec0942fa0\n'
 open(os.path.join(OUT, 'ads.txt'), 'w').write(GOOGLE_SATIR)
-# Uygulama reklamları: AdMob + aracılık ağları (Unity listesi Unity panelinden kopyalandı).
-_ek = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'app_ads_unity.txt')
-_unity = open(_ek, encoding='utf-8').read().strip() + '\n' if os.path.exists(_ek) else ''
-open(os.path.join(OUT, 'app-ads.txt'), 'w').write('OWNERDOMAIN=matali.com.tr\n' + GOOGLE_SATIR + _unity)
+# Uygulama reklamları: AdMob + aracılık ağları (site/app_ads_*.txt, her ağın panelinden kopyalandı).
+import glob as _glob
+_gor, _ag = set(), []
+for _f in sorted(_glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'app_ads_*.txt'))):
+    for _l in open(_f, encoding='utf-8').read().splitlines():
+        _l = _l.strip()
+        _k = ','.join(x.strip().lower() for x in _l.split(',')[:3])
+        if _l and not _l.startswith('#') and _k not in _gor:
+            _gor.add(_k); _ag.append(_l)
+open(os.path.join(OUT, 'app-ads.txt'), 'w').write('OWNERDOMAIN=matali.com.tr\n' + GOOGLE_SATIR + '\n'.join(_ag) + '\n')
 open(os.path.join(OUT, 'llms.txt'), 'w', encoding='utf-8').write(
     '# Matali Studio\n\n> Bağımsız geliştirici Matali Studio’nun Android uygulamaları. Hepsi Google Play’de.\n\n## Uygulamalar\n\n'
     + ''.join(f'- [{u["ad"]}]({SITE}/uygulama/{u["slug"]}/): {u["ozet"]}\n' for u in UYG)
